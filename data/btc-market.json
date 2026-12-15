@@ -1,7 +1,7 @@
 {
   "schema": 12,
   "release": "V12.3",
-  "generated_at": "2026-12-15T07:04:57.400Z",
+  "generated_at": "2026-12-15T12:58:26.680Z",
   "cost": "$0",
   "api_keys_required": false,
   "api_keys": [],
@@ -14,7 +14,7 @@
     "hyperliquid": "ok",
     "kraken_futures": "error",
     "kraken_funding": "unavailable",
-    "bybit": "ok (optional; not core)",
+    "bybit": "error (optional; not relied upon)",
     "kraken_spot": "ok",
     "spot": "ok",
     "usdt_usd": "ok: coinbase+kraken"
@@ -28,26 +28,26 @@
       "okx": {
         "status": "ok",
         "contract": "BTC-USDT-SWAP",
-        "observed_at": "2026-12-15T07:04:55.731Z",
-        "oi_usd": 1447665267.6536446,
-        "oi_btc": 32883.2481000001,
-        "funding_rate_percent": 0.0082114082734,
+        "observed_at": "2026-12-15T12:58:25.385Z",
+        "oi_usd": 1420596638.237285,
+        "oi_btc": 31000.066300000104,
+        "funding_rate_percent": -0.0031223359942899997,
         "funding_interval_hours": 8,
-        "mark_price": 44006.6,
+        "mark_price": 45809.2,
         "timestamp_basis": "provider",
-        "implied_btc": 32896.5489,
+        "implied_btc": 31011.1645,
         "unit_check": "ok"
       },
       "deribit": {
         "status": "ok",
         "contract": "BTC-PERPETUAL",
-        "observed_at": "2026-12-15T07:04:55.953Z",
-        "oi_usd": 735825700,
-        "funding_rate_percent": -0.018767,
+        "observed_at": "2026-12-15T12:58:25.548Z",
+        "oi_usd": 778678130,
+        "funding_rate_percent": -0.024977000000000003,
         "funding_interval_hours": 8,
-        "mark_price": 43953.94,
+        "mark_price": 45784.42,
         "timestamp_basis": "provider",
-        "implied_btc": 16740.836,
+        "implied_btc": 17007.4914,
         "unit_check": "ok"
       },
       "bitmex": {
@@ -57,15 +57,15 @@
       "hyperliquid": {
         "status": "ok",
         "contract": "BTC perpetual",
-        "oi_usd": 2072715269.0556002,
-        "oi_btc": 47094.3213,
-        "funding_rate_percent": 0.01,
+        "oi_usd": 2036291120.4404,
+        "oi_btc": 44441.09822,
+        "funding_rate_percent": 0.00527632,
         "funding_interval_hours": 8,
         "funding_source_interval_hours": 1,
-        "mark_price": 44012,
-        "observed_at": "2026-12-15T07:04:57.140Z",
+        "mark_price": 45820,
+        "observed_at": "2026-12-15T12:58:26.481Z",
         "timestamp_basis": "response_received",
-        "implied_btc": 47094.3213,
+        "implied_btc": 44441.0982,
         "unit_check": "ok"
       },
       "kraken": {
@@ -95,16 +95,24 @@
         }
       },
       "bybit": {
-        "status": "ok",
+        "status": "error",
         "core": false,
-        "observed_at": "2026-12-15T07:04:57.050Z",
-        "oi_usd": 3230634021.94,
-        "oi_btc": 73405.316,
-        "funding_rate_percent": -0.00539,
-        "mark_price": 44010.9,
-        "timestamp_basis": "provider",
-        "implied_btc": 73405.316,
-        "unit_check": "ok"
+        "error": "HTTP 403 Forbidden",
+        "last_verified": {
+          "observed_at": "2026-12-15T07:04:57.050Z",
+          "value": {
+            "status": "ok",
+            "core": false,
+            "observed_at": "2026-12-15T07:04:57.050Z",
+            "oi_usd": 3230634021.94,
+            "oi_btc": 73405.316,
+            "funding_rate_percent": -0.00539,
+            "mark_price": 44010.9,
+            "timestamp_basis": "provider",
+            "implied_btc": 73405.316,
+            "unit_check": "ok"
+          }
+        }
       }
     },
     "aggregate": {
@@ -115,8 +123,8 @@
         "deribit",
         "hyperliquid"
       ],
-      "oi_usd": 4256206236.7092447,
-      "funding_rate_percent": 0.004418320280720367,
+      "oi_usd": 4235565888.677685,
+      "funding_rate_percent": -0.0031024190039092817,
       "funding_venue_count": 3,
       "funding_venues": [
         "okx",
@@ -146,19 +154,19 @@
   },
   "spot": {
     "status": "ok",
-    "observed_at": "2026-12-15T07:04:57.399Z",
+    "observed_at": "2026-12-15T12:58:26.680Z",
     "timestamp_basis": "validated provider timestamps; Kraken response received",
     "source": "Coinbase BTC-USD + Kraken XBT/USD vs USDT-normalized OKX BTC-USDT",
-    "coinbase_usd": 43983.72,
-    "kraken_usd": 43988,
-    "us_spot_average_usd": 43985.86,
-    "okx_usdt": 44037.6,
-    "coinbase_usdt_usd": 0.99909,
-    "kraken_usdt_usd": 0.99903,
-    "usdt_usd": 0.9990600000000001,
-    "okx_usd_equivalent": 43996.204656,
-    "us_spot_premium_percent_raw": -0.1175,
-    "us_spot_premium_percent": -0.0235,
+    "coinbase_usd": 45795.51,
+    "kraken_usd": 45794.5,
+    "us_spot_average_usd": 45795.005000000005,
+    "okx_usdt": 45846.4,
+    "coinbase_usdt_usd": 0.99895,
+    "kraken_usdt_usd": 0.999,
+    "usdt_usd": 0.998975,
+    "okx_usd_equivalent": 45799.407439999995,
+    "us_spot_premium_percent_raw": -0.1121,
+    "us_spot_premium_percent": -0.0096,
     "premium_status": "usdt_normalized",
     "note": "OKX BTC-USDT is converted to USD using live Coinbase/Kraken USDT-USD before comparison."
   },
@@ -169,7 +177,7 @@
   },
   "health": {
     "schema": 1,
-    "assessed_at": "2026-12-15T07:04:57.400Z",
+    "assessed_at": "2026-12-15T12:58:26.680Z",
     "overall": {
       "quality": "unknown",
       "reason": "At least one required scored component is not fully verified."
@@ -203,9 +211,9 @@
         "excluded_from_overall": true
       },
       "bybit": {
-        "quality": "verified",
+        "quality": "unknown",
         "coverage": "optional",
-        "reason": "Bybit is available but excluded from the fixed core.",
+        "reason": "Bybit is unavailable and has no effect on dashboard health.",
         "optional": true
       }
     }
